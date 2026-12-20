@@ -1,36 +1,43 @@
-# Lost & Found MVP
+# Lost and Found
 
-Simple academic project to post and view lost/found items.
+A lost and found web application where people can post items they have lost or found and browse what others have reported. This is an academic MVP with a separate client and server.
 
-## Prerequisites
-- Node.js
-- MongoDB (running locally on port 27017)
+## Features
 
-## Setup & Run
+- View lost items
+- View found items
+- Post a lost item
+- Post a found item
+- REST API backed by MongoDB
 
-### 1. Database
-Ensure MongoDB is running.
+## Tech stack
 
-### 2. Backend
-Open a terminal in the root and run:
+- Frontend: React with Vite (in `client/`)
+- Backend: Node.js, Express (in `server/`)
+- Database: MongoDB
+
+## How it works
+
+The React client calls the Express API to create and list lost and found item records. The server stores those records in MongoDB and serves them back to the client.
+
+## Getting started
+
+Make sure MongoDB is running locally, then start the backend:
+
 ```bash
 cd server
 npm install
 npm run dev
 ```
-Server runs on `http://localhost:5000`.
 
-### 3. Frontend
-Open another terminal and run:
+The server runs on http://localhost:5000.
+
+In another terminal, start the frontend:
+
 ```bash
 cd client
 npm install
 npm run dev
 ```
-Frontend runs on `http://localhost:5173` (or similar).
 
-## Features
-- View Lost Items
-- View Found Items
-- Post Lost Item
-- Post Found Item
+The frontend runs on http://localhost:5173.
